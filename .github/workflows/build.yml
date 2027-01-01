@@ -1,0 +1,74 @@
+name
+:
+Build Fabric Mod
+
+Copy path
+
+on
+:
+
+Copy path
+workflow_dispatch
+:
+null
+
+Copy path
+
+push
+:
+
+Copy path
+
+branches
+:
+1 öğe
+
+Copy path
+
+jobs
+:
+
+Copy path
+
+build
+:
+
+Copy path
+runs-on
+:
+ubuntu-latest
+
+Copy path
+
+steps
+:
+
+Copy path
+
+0
+:
+1 key
+
+Copy path
+
+1
+:
+2 keys
+
+Copy path
+
+2
+:
+1 key
+
+Copy path
+
+3
+:
+1 key
+
+Copy path
+
+4
+:
+2 keys
