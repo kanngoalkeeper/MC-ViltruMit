@@ -1,74 +1,23 @@
-name
-:
-Build Fabric Mod
+name: Build Fabric Mod
 
-Copy path
+on:
+  workflow_dispatch:
+  push:
+    branches: [ "main" ]
 
-on
-:
-
-Copy path
-workflow_dispatch
-:
-null
-
-Copy path
-
-push
-:
-
-Copy path
-
-branches
-:
-1 öğe
-
-Copy path
-
-jobs
-:
-
-Copy path
-
-build
-:
-
-Copy path
-runs-on
-:
-ubuntu-latest
-
-Copy path
-
-steps
-:
-
-Copy path
-
-0
-:
-1 key
-
-Copy path
-
-1
-:
-2 keys
-
-Copy path
-
-2
-:
-1 key
-
-Copy path
-
-3
-:
-1 key
-
-Copy path
-
-4
-:
-2 keys
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+          cache: 'gradle'
+      - run: chmod +x gradlew
+      - run: ./gradlew build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: viltrumite-progression-jar
+          path: build/libs/*.jar
